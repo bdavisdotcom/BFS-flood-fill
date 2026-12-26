@@ -2,12 +2,12 @@ Simple BFS Flood fill non-recursive algorithm using a queue
 
 Algorithm is visualized using Raylib, and progress is stepped via 0.1s intervals.
 
-p pauses
-esc quits
+* p pauses
+* esc quits
 
-black color is untouched square
-blue is ignore square
-green is fill progress
+* black color is untouched square
+* blue is ignore square
+* green is fill progress
 
 Requires Raylib library + your own build commands
 
